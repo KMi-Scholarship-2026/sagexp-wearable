@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this web artifact, please cite the accompanying record as specified below."
+authors:
+  - family-names: "Phillips"
+    given-names: "Temiloluwa"
+title: "Personalised vs. Population-Level Baselines for Stress Detection in Young People: A SAGEXP Feasibility Study"
+version: 1.0.0
+date-released: 2026-11-16
+doi: "10.21954/ou.ro.00112554"
+keywords:
+  - "SAGEXP"
+  - "Wearable physiological sensing"
+  - "Personalised machine learning"
+  - Stress detection"
+  - "Youth mental health"
+  - "WESAD dataset"
+preferred-citation:
+  type: generic
+  authors:
+    - family-names: "Phillips"
+      given-names: "Temiloluwa"
+  title: "Personalised vs. Population-Level Baselines for Stress Detection in Young People: A SAGEXP Feasibility Study"
+  year: 2026
+  publisher:
+    name: "Knowledge Media Institute, The Open University"
+  doi: "10.21954/ou.ro.00112554"
