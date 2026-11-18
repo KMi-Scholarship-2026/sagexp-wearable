@@ -51,12 +51,14 @@ If you build upon this work, in your own research, please cite our publication:
 ---
 ## Notebook Overview
 
-This Jupyter notebook implements a **complete machine learning pipeline** for stress detection that:
+The Jupyter notebook implements a **complete machine learning pipeline** for stress detection that:
 1. Builds a population-wide baseline stress detection model
 2. Personalizes the model for individual subjects
 3. Sends real-time predictions to Azure IoT Hub
 
 The system provides an **interactive UI** using Jupyter Widgets, allowing users to train models and view results with simple button clicks.
+
+<a href="sagexp_demo.html" target="_blank" rel="noopener noreferrer">View the Jupyter Notebook</a>
 
 ---
 
