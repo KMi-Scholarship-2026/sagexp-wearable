@@ -3,10 +3,12 @@ message: "If you use this web artifact, please cite the accompanying record as s
 authors:
   - family-names: "Phillips"
     given-names: "Temiloluwa"
-title: "Personalised vs. Population-Level Baselines for Stress Detection in Young People: A SAGEXP Feasibility Study"
+title: "Personalised vs. Population-Level Baselines for SAGEXP Demo"
 version: 1.0.0
 date-released: 2026-11-16
-doi: "10.21954/ou.ro.00112554"
+license: MIT
+repository-code: "https://github.com/KMi-Scholarship-2026/sagexp-wearable"
+url: "https://kmi-scholarship-2026.github.io/sagexp-wearable/"
 keywords:
   - "SAGEXP"
   - "Wearable physiological sensing"
